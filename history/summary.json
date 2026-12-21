@@ -14,7 +14,7 @@
     "timeDay": 1532,
     "timeWeek": 1607,
     "timeMonth": 1480,
-    "timeYear": 1484,
+    "timeYear": 1485,
     "dailyMinutesDown": {
       "2026-10-11": 701,
       "2026-11-09": 627
@@ -35,7 +35,7 @@
     "timeDay": 594,
     "timeWeek": 774,
     "timeMonth": 769,
-    "timeYear": 548,
+    "timeYear": 547,
     "dailyMinutesDown": {
       "2026-02-15": 736,
       "2026-02-16": 1212,
@@ -94,7 +94,7 @@
     "timeDay": 325,
     "timeWeek": 405,
     "timeMonth": 445,
-    "timeYear": 444,
+    "timeYear": 443,
     "dailyMinutesDown": {
       "2026-06-05": 100,
       "2026-07-26": 120
@@ -105,17 +105,17 @@
     "url": "https://repository.arizona.edu/",
     "icon": "https://icons.duckduckgo.com/ip3/repository.arizona.edu.ico",
     "slug": "campus-repository",
-    "status": "down",
+    "status": "up",
     "uptime": "99.22%",
-    "uptimeDay": "99.98%",
-    "uptimeWeek": "100.00%",
-    "uptimeMonth": "98.48%",
-    "uptimeYear": "98.65%",
-    "time": 2274,
-    "timeDay": 1004,
-    "timeWeek": 1431,
-    "timeMonth": 2419,
-    "timeYear": 2308,
+    "uptimeDay": "87.81%",
+    "uptimeWeek": "98.26%",
+    "uptimeMonth": "98.08%",
+    "uptimeYear": "98.62%",
+    "time": 2272,
+    "timeDay": 1051,
+    "timeWeek": 1389,
+    "timeMonth": 2379,
+    "timeYear": 2307,
     "dailyMinutesDown": {
       "2025-12-28": 12,
       "2026-01-09": 19,
@@ -165,7 +165,8 @@
       "2026-11-21": 114,
       "2026-11-22": 360,
       "2026-11-25": 192,
-      "2026-12-20": 0
+      "2026-12-21": 53,
+      "2026-12-20": 123
     }
   },
   {
@@ -183,7 +184,7 @@
     "timeDay": 1332,
     "timeWeek": 1209,
     "timeMonth": 1128,
-    "timeYear": 1363,
+    "timeYear": 1365,
     "dailyMinutesDown": {
       "2026-01-31": 41,
       "2026-02-03": 39,
@@ -220,7 +221,7 @@
     "timeDay": 206,
     "timeWeek": 212,
     "timeMonth": 193,
-    "timeYear": 247,
+    "timeYear": 248,
     "dailyMinutesDown": {
       "2026-01-18": 60,
       "2026-01-25": 44,
@@ -257,7 +258,7 @@
     "timeDay": 579,
     "timeWeek": 459,
     "timeMonth": 390,
-    "timeYear": 566,
+    "timeYear": 567,
     "dailyMinutesDown": {
       "2026-01-13": 295,
       "2026-03-24": 138,
