@@ -107,10 +107,10 @@
     "slug": "campus-repository",
     "status": "degraded",
     "uptime": "99.22%",
-    "uptimeDay": "99.97%",
-    "uptimeWeek": "98.25%",
-    "uptimeMonth": "99.16%",
-    "uptimeYear": "98.62%",
+    "uptimeDay": "93.47%",
+    "uptimeWeek": "97.33%",
+    "uptimeMonth": "98.95%",
+    "uptimeYear": "98.60%",
     "time": 2296,
     "timeDay": 16836,
     "timeWeek": 3344,
@@ -167,7 +167,7 @@
       "2026-11-25": 192,
       "2026-12-21": 53,
       "2026-12-20": 123,
-      "2026-12-24": 0
+      "2026-12-24": 94
     }
   },
   {
