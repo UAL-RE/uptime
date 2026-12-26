@@ -5,20 +5,20 @@
     "icon": "https://icons.duckduckgo.com/ip3/data.library.arizona.edu.ico",
     "slug": "data-cooperative-site",
     "status": "down",
-    "uptime": "99.92%",
-    "uptimeDay": "93.86%",
-    "uptimeWeek": "99.12%",
-    "uptimeMonth": "99.80%",
-    "uptimeYear": "99.73%",
+    "uptime": "99.91%",
+    "uptimeDay": "66.38%",
+    "uptimeWeek": "95.20%",
+    "uptimeMonth": "98.89%",
+    "uptimeYear": "99.66%",
     "time": 1309,
     "timeDay": 0,
     "timeWeek": 1609,
-    "timeMonth": 1498,
+    "timeMonth": 1504,
     "timeYear": 1490,
     "dailyMinutesDown": {
       "2026-10-11": 701,
       "2026-11-09": 627,
-      "2026-12-26": 88
+      "2026-12-26": 484
     }
   },
   {
@@ -27,7 +27,7 @@
     "icon": "https://icons.duckduckgo.com/ip3/arizona.figshare.com.ico",
     "slug": "re-data",
     "status": "up",
-    "uptime": "98.60%",
+    "uptime": "98.61%",
     "uptimeDay": "100.00%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
@@ -35,7 +35,7 @@
     "time": 566,
     "timeDay": 955,
     "timeWeek": 778,
-    "timeMonth": 771,
+    "timeMonth": 770,
     "timeYear": 530,
     "dailyMinutesDown": {
       "2026-02-15": 736,
@@ -94,7 +94,7 @@
     "time": 432,
     "timeDay": 473,
     "timeWeek": 433,
-    "timeMonth": 444,
+    "timeMonth": 442,
     "timeYear": 444,
     "dailyMinutesDown": {
       "2026-06-05": 100,
@@ -106,17 +106,17 @@
     "url": "https://repository.arizona.edu/",
     "icon": "https://icons.duckduckgo.com/ip3/repository.arizona.edu.ico",
     "slug": "campus-repository",
-    "status": "down",
-    "uptime": "99.21%",
-    "uptimeDay": "83.55%",
-    "uptimeWeek": "92.99%",
-    "uptimeMonth": "98.39%",
-    "uptimeYear": "98.52%",
-    "time": 2315,
-    "timeDay": 4799,
-    "timeWeek": 3600,
-    "timeMonth": 2385,
-    "timeYear": 2354,
+    "status": "up",
+    "uptime": "99.19%",
+    "uptimeDay": "56.08%",
+    "uptimeWeek": "89.06%",
+    "uptimeMonth": "97.48%",
+    "uptimeYear": "98.44%",
+    "time": 2318,
+    "timeDay": 4289,
+    "timeWeek": 3530,
+    "timeMonth": 2423,
+    "timeYear": 2355,
     "dailyMinutesDown": {
       "2025-12-28": 12,
       "2026-01-09": 19,
@@ -170,7 +170,7 @@
       "2026-12-20": 123,
       "2026-12-24": 295,
       "2026-12-25": 227,
-      "2026-12-26": 9
+      "2026-12-26": 405
     }
   },
   {
@@ -187,7 +187,7 @@
     "time": 1317,
     "timeDay": 760,
     "timeWeek": 1117,
-    "timeMonth": 1145,
+    "timeMonth": 1151,
     "timeYear": 1366,
     "dailyMinutesDown": {
       "2026-01-31": 41,
@@ -224,7 +224,7 @@
     "time": 265,
     "timeDay": 260,
     "timeWeek": 225,
-    "timeMonth": 197,
+    "timeMonth": 199,
     "timeYear": 244,
     "dailyMinutesDown": {
       "2026-01-18": 60,
@@ -261,7 +261,7 @@
     "time": 530,
     "timeDay": 374,
     "timeWeek": 382,
-    "timeMonth": 397,
+    "timeMonth": 395,
     "timeYear": 566,
     "dailyMinutesDown": {
       "2026-01-13": 295,
